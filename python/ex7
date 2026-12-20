@@ -1,0 +1,6 @@
+import math
+
+n = int(input())
+res1 = round(math.cos(n)**2 + math.sqrt(abs(n)) + math.log10(abs(n) + 1), 2)
+res2 = round((n + math.tau) / 50, 2)
+print(res1, res2)
