@@ -1,0 +1,6 @@
+import math
+
+a = int(input())
+k = round(math.sqrt(abs(a)) + math.log(abs(a) + 1) + math.sin(a)**2, 2)
+p = round((a * math.e) / 100, 2)
+print(k, p)
