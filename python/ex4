@@ -1,0 +1,8 @@
+n = int(input())
+k = int(input())
+
+mandarin = k // n
+print(mandarin)
+mandarin = k % n
+
+print(mandarin)
